@@ -677,5 +677,45 @@
     "url": "http://arxiv.org/abs/2611.35648v1",
     "summary_ja": "RS CVn型星UX Ariで、光学フレアに伴うフィラメント噴出を高分散分光で捉えた。フレアは150時間以上継続し、Hαエネルギーは1.47×10^37 erg、白色光換算で約10^39 ergと最大級のスーパーフレアに匹敵する。フレア初期に-143.9 km/sの青方偏移吸収が現れ、減速して赤方偏移吸収へ転じたことから、失敗したフィラメント噴出と解釈した。噴出質量や運動エネルギーも導出した。UX Ariのスーパーフレア、Hαプロファイル、CME的質量放出という研究テーマに直結する。",
     "abstract": "Stellar flares can be accompanied by filament/prominence eruptions, which may lead to stellar coronal mass ejections (CMEs) that have significant impacts on surrounding exoplanets and stellar evolution. We report the capture of a filament eruption associated with an optical flare on the RS CVn-type star UX Ari. Based on high-resolution spectroscopic observations, we investigate the Doppler-shifted absorption features appeared in the H$_α$ flaring spectra, which can be indicative of a filament eruption. A huge optical flare was observed, which lasted for a duration of at least 150 hours and released an energy of about $1.47 \\times 10^{37}$ erg in the H$_α$ line. The corresponding bolometric white-light energy is converted to be $1.03 \\times 10^{39}$ erg, indicating that the flare is comparable to the most intense stellar superflares. A blueshifted absorption feature with a bulk velocity of -143.9 km s$^{-1}$ emerged in the H$_α$ line region during the initial phase of the flare, which then decelerated and turned into a redshifted absorption. This suggests that a filament eruption happened and ultimately fell back toward the star, suggesting that it represents a failed filament eruption. The erupted filament mass of $8.5-15.0 \\times 10^{20}$ g and the kinetic energy of $8.8-15.5 \\times 10^{34}$ erg are derived. Furthermore, the relationship between the filament eruption and the flare is likely characterized by a sympathetic eruption."
+  },
+  "1796617259.727789": {
+    "id": "2612.00603v1",
+    "title": "Fallback-Triggered Reconnection Drives Coronal Mass Ejections on II Pegasi",
+    "title_ja": "落下物質が引き起こす磁気リコネクションがII Pegasiのコロナ質量放出を駆動する",
+    "authors": [
+      "Dongtao Cao",
+      "Shenghong Gu"
+    ],
+    "url": "http://arxiv.org/abs/2612.00603v1",
+    "summary_ja": "RS CVn型連星II PegをNARVALで高分散分光観測し、ループ頂部での凝縮、重力落下、放出の連続的な過程を捉えた。同じ活動領域の3つのフレアのうち2つでHαが青方偏移し、最大速度は表面脱出速度306 km/sの1.7倍と1.07倍に達して質量放出を示した。残る1つは赤方偏移して閉じた事象だった。落下物質がリコネクションを誘発するという新しい噴出経路を提案しており、Hαプロファイルによるフレア・CME研究に直結する。",
+    "abstract": "Stellar coronal mass ejections (CMEs) play key roles in stellar evolution and planetary habitability. On the Sun, CMEs typically originate from preexisting prominences or filaments, while materials condensed via the evaporation--condensation process have only been observed to remain confined or fall back as rain---never to trigger reconnection or drive eruptions. Here, we present high-resolution spectroscopic observations of II Pegasi (II Peg) obtained by the NARVAL, which captured successive sequences of loop-top condensation, gravitational fallback, and subsequent ejection, associated with stellar flares. Three successive flares originating from the same active region exhibited similar early phase spectral evolution but diverged into distinct final outcomes. Two flares developed to show blueshifted emission in the H$α$ line, with maximum velocities reaching 1.7 and 1.07 times the stellar surface escape velocity (306 km s$^{-1}$), indicating mass ejections. In contrast, the third flare exhibited a redshifted emission feature in the H$α$ line, signifying a confined event. We interpret these contrasting behaviors within an impact-triggered magnetic reconnection framework, in which the final trajectory---eruptive or confined---is set by whether the newly reconnected field lines open outward or remain closed. Our studies show that stellar CMEs can arise directly from coronal condensations that fall back, trigger reconnection, and are subsequently ejected, revealing a previously unrecognized eruption pathway."
+  },
+  "1796617259.891349": {
+    "id": "2612.01822v1",
+    "title": "Large-sample Statistics of Flares in Eclipsing Binaries Based on TESS and Gaia Data",
+    "title_ja": "TESSとGaiaデータに基づく食連星のフレアの大規模統計",
+    "authors": [
+      "Yu-Fei Chen",
+      "Sheng-Bang Qian",
+      "Li-Ying Zhu",
+      "Xiao Zhou",
+      "Fang-Bin Meng",
+      "Er-Gang Zhao"
+    ],
+    "url": "http://arxiv.org/abs/2612.01822v1",
+    "summary_ja": "TESSの食連星3420個からフレアを自動検出する新手法を構築し、1330個で9090個のフレアを得た。M型星の60%超がフレアを起こし、連星のフレアは単独星より高エネルギーで長く続くことを示した。連星系のフレアエネルギー議論に直結し、関連度が高い。",
+    "abstract": "Stellar flares are one of the most prominent phenomena on the surface of stars, and they can have a profound impact on the space environment, constrain the stellar magnetic evolution theory, and support livable exoplanet surveys. Limited by observations, previous research was aimed at individual flaring stars, especially those with superflares. Here we searched for flares in a large-scale eclipsing-binary catalog to check their overall behavior. We constructed a new method to automatically recognize flares, extract the flare signal from a light-curve base on the adjacent flux-difference array, and calculate flare energy in terms of the synthetic luminosity of binaries. Utilizing this method, we analyzed 3420 Transiting Exoplanet Survey Satellite (TESS) eclipsing binaries, 1330 of which return 9090 flare signals. Based on the result, we provide statistics that show relations between flare behavior and individual component parameters that are obtained from Gaia DR3. The main conclusions include: (1) the flare rate among different spectral types of stars increases from A to M types, and over 60% of M-type stars in binaries have flares; (2) the frequency of flares $dN/dE \\sim 1.68 \\pm 0.05$, and this is similar to the most active G-type dwarfs; (3) flares on binaries emit more energy and last longer than those on single stars; (4) the peak ratio of flares is constrained partly by tidal potential, which may lead to multiple nanoflares causing an extended cooling timescale."
+  },
+  "1796617260.055879": {
+    "id": "2612.01193v1",
+    "title": "Comparison between Sun-as-a-star and Spatially Resolved Velocities of Solar Prominence Eruptions",
+    "title_ja": "太陽プロミネンス噴出の太陽を恒星として見たときの速度と空間分解速度の比較",
+    "authors": [
+      "Takato Otsu",
+      "Ayumi Asai"
+    ],
+    "url": "http://arxiv.org/abs/2612.01193v1",
+    "summary_ja": "恒星フレアのHαスペクトルに見られるドップラー成分のガウスフィットによる速度パラメータの意味を、空間分解した太陽プロミネンス噴出のHα観測で検証した。中心速度は全体運動、速度幅は速度分布の幅を反映することを示した。Hαプロファイルによる質量放出(CME的)の解釈の基盤となり、関連度が高い。",
+    "abstract": "Doppler-shifted components in H$α$ spectra of stellar flares are sometimes interpreted as signatures of prominence/filament eruptions. However, the physical meaning of the velocity parameters derived from their Gaussian fitting, which is commonly used to analyze such Doppler-shifted signatures, remains unclear because of the lack of spatial information. In this study, we investigate the physical meaning of the velocity parameters (central velocity and velocity width) obtained from Gaussian fitting by using spatially resolved H$α$ observations of solar prominence eruptions. We performed cloud model fitting of H$α$ spectra to derive Doppler velocities at each spatial position and examined their distributions. From the velocity distributions, we derived the spatially averaged velocity and the width of the velocity distributions, which represent the overall and internal motions of the prominence, respectively. In parallel, we constructed Sun-as-a-star H$α$ spectra by spatially integrating H$α$ spectra and applied Gaussian fitting to derive the corresponding central velocity and velocity width. We find that the Gaussian central velocity closely corresponds to the spatially averaged velocity of the prominence, indicating that the central velocity traces the overall motions of erupting prominences. Furthermore, the Gaussian velocity width mainly reflects the width of the velocity distribution. This implies that not only the overall motions but also the internal motions of prominences such as untwisting/expanding motions can be inferred from spatially integrated stellar spectra. Our results are further supported by an analytical formulation of Sun-as-a-star spectra based on simplified assumptions. This study provides a robust physical basis for the analysis of stellar prominence eruptions."
   }
 }
